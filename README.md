@@ -24,7 +24,7 @@ Instead of trusting whatever a RAG system retrieves, ARA splits an answer into s
 
 ### LogProof
 
-*November to December 2026. The code is not public yet; there is [a longer write-up on my portfolio](https://darkmatter1217.github.io/#logproof).*
+November to December 2026 · [Code](https://github.com/DarkMatter1217/logproof-) · [Write-up on my portfolio](https://darkmatter1217.github.io/#logproof)
 
 LogProof finds failing sessions in system logs and has a language model explain each failure. Every sentence has to cite the log lines behind it, and a rule-based checker hides the sentences those lines don't support.
 
